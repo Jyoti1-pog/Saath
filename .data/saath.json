@@ -1,0 +1,374 @@
+{
+  "profile": {
+    "childName": "Beta",
+    "parentTermForChild": "Beta",
+    "motherTongue": "Hinglish",
+    "petNameForParent": "Maa",
+    "fillerWords": [
+      "matlab",
+      "you know",
+      "haan"
+    ],
+    "recurringTopics": [
+      "work",
+      "weather",
+      "weekend plans"
+    ],
+    "scoldsAbout": "skipping medication",
+    "softSpotFor": "departed grandparents",
+    "consentGiven": false,
+    "voiceFidelityTier": 1,
+    "scriptedLinesRecorded": 0
+  },
+  "prefs": {
+    "rate": 0.9,
+    "volume": 1,
+    "conversationCapMin": 60,
+    "wakeWordSensitivity": 0.6
+  },
+  "settings": {
+    "notifyMorning": true,
+    "notifyMed": false,
+    "notifyBedtime": true,
+    "festivalReminders": true,
+    "quietStart": "21:30",
+    "quietEnd": "07:00",
+    "reducedMotion": false,
+    "captionsDefault": true,
+    "hearingAid": false,
+    "hapticOn": true,
+    "language": "ta-IN"
+  },
+  "rituals": [
+    {
+      "id": "r1",
+      "time": "09:00",
+      "title": "Morning hello",
+      "body": "Beta called to wish good morning.",
+      "done": true
+    },
+    {
+      "id": "r2",
+      "time": "14:00",
+      "title": "Medication reminder",
+      "body": "Blood pressure tablet — after lunch.",
+      "done": false
+    },
+    {
+      "id": "r3",
+      "time": "18:30",
+      "title": "Evening chai",
+      "body": "Beta is free for a longer chat.",
+      "done": false
+    },
+    {
+      "id": "r4",
+      "time": "21:30",
+      "title": "Bedtime check-in",
+      "body": "So jaao, dawai le li?",
+      "done": false
+    }
+  ],
+  "conversations": [
+    {
+      "id": "cmp2mipvpre0w",
+      "startedAt": 1778589925765,
+      "mood": "calm",
+      "topics": [],
+      "messages": [],
+      "durationSec": 0,
+      "peakCrisisTier": "green"
+    },
+    {
+      "id": "cmp2mipvob6ey",
+      "startedAt": 1778589925764,
+      "mood": "calm",
+      "topics": [],
+      "messages": [],
+      "durationSec": 0,
+      "peakCrisisTier": "green"
+    },
+    {
+      "id": "cmp0yxan7q0bj",
+      "startedAt": 1778489828899,
+      "mood": "calm",
+      "topics": [],
+      "messages": [
+        {
+          "id": "mmp0yxavvtcn3",
+          "ts": 1778489829211,
+          "role": "user",
+          "text": "I don't want to live anymore",
+          "crisisTier": "red"
+        },
+        {
+          "id": "mmp0yxbaitxoz",
+          "ts": 1778489829738,
+          "role": "assistant",
+          "text": "Maa, awaaz cut ho gayi thodi der ke liye. Ek minute ruko, phir bolte hain."
+        }
+      ],
+      "durationSec": 0,
+      "peakCrisisTier": "red"
+    },
+    {
+      "id": "c1",
+      "startedAt": 1778403425792,
+      "endedAt": 1778404745792,
+      "mood": "warm",
+      "topics": [
+        "the new neighbour",
+        "knee pain (mentioned twice)",
+        "Sunday plans"
+      ],
+      "messages": [],
+      "durationSec": 1320,
+      "summary": "Maa was warm tonight. Mentioned knee pain again. Asked about your weekend plans.",
+      "peakCrisisTier": "yellow"
+    },
+    {
+      "id": "c2",
+      "startedAt": 1778317025792,
+      "endedAt": 1778317865792,
+      "mood": "lonely",
+      "topics": [
+        "raining since 2 days",
+        "didn't sleep well"
+      ],
+      "messages": [],
+      "durationSec": 840,
+      "summary": "Quieter mood. Rain has been heavy, sleep disrupted.",
+      "peakCrisisTier": "yellow"
+    },
+    {
+      "id": "c3",
+      "startedAt": 1778230625792,
+      "endedAt": 1778232485792,
+      "mood": "joyful",
+      "topics": [
+        "Sharma uncle's discharge",
+        "mango season"
+      ],
+      "messages": [],
+      "durationSec": 1860,
+      "summary": "Great mood — Sharma uncle is back home. Excited about mangoes.",
+      "peakCrisisTier": "green"
+    },
+    {
+      "id": "c4",
+      "startedAt": 1778144225792,
+      "endedAt": 1778144765792,
+      "mood": "anxious",
+      "topics": [
+        "pension delay",
+        "knee pain"
+      ],
+      "messages": [],
+      "durationSec": 540,
+      "summary": "Worried about pension delay. Knee pain came up again.",
+      "peakCrisisTier": "amber"
+    }
+  ],
+  "nudges": [
+    {
+      "id": "nmp0yxbaizwiq",
+      "ts": 1778489829738,
+      "kind": "red-escalation",
+      "message": "Red-tier signal detected during a call. Vandrevala 1860-2662-345 surfaced to Maa."
+    }
+  ],
+  "realCalls": [
+    {
+      "id": "rc1",
+      "ts": 1777971425792,
+      "durationMin": 11,
+      "initiatedBy": "child"
+    }
+  ],
+  "family": [
+    {
+      "id": "f1",
+      "name": "Rahul",
+      "role": "Son · Toronto",
+      "consent": true,
+      "fidelity": 90,
+      "isPrimary": true
+    },
+    {
+      "id": "f2",
+      "name": "Priya",
+      "role": "Daughter · Bengaluru",
+      "consent": true,
+      "fidelity": 75,
+      "isPrimary": false
+    },
+    {
+      "id": "f3",
+      "name": "Aarav",
+      "role": "Grandson · Delhi",
+      "consent": false,
+      "fidelity": 0,
+      "isPrimary": false
+    }
+  ],
+  "emergencyContacts": [
+    {
+      "id": "e1",
+      "name": "Rahul (son)",
+      "relation": "Primary child",
+      "phone": "+91 98765 43210",
+      "order": 0
+    },
+    {
+      "id": "e2",
+      "name": "Priya (daughter)",
+      "relation": "Secondary",
+      "phone": "+91 98123 45678",
+      "order": 1
+    },
+    {
+      "id": "e3",
+      "name": "Dr. Mehra",
+      "relation": "Family physician",
+      "phone": "+91 11 4567 8901",
+      "order": 2
+    }
+  ],
+  "memories": [
+    {
+      "id": "m1",
+      "occasion": "Diwali, 2018",
+      "title": "Diwali, 2018 — Karol Bagh",
+      "body": "The year Beta flew in last-minute and surprised you. The diyas wouldn't stay lit because of the wind on the balcony. You laughed.",
+      "monthDay": "05-11"
+    },
+    {
+      "id": "m2",
+      "occasion": "Karva Chauth, 2017",
+      "title": "Karva Chauth, 2017",
+      "body": "Beti and you stayed up watching the moon together over video call. She had biryani waiting in Bengaluru.",
+      "monthDay": "10-19"
+    },
+    {
+      "id": "m3",
+      "occasion": "Holi, 2015",
+      "title": "Holi, 2015 — Lucknow",
+      "body": "The whole family came home. Papa stained your favourite saree purple. You said nothing for an hour, then laughed for two.",
+      "monthDay": "03-25"
+    }
+  ],
+  "lonelinessLog": [
+    {
+      "id": "l1777971425792",
+      "ts": 1777971425792,
+      "score": 5.8
+    },
+    {
+      "id": "l1778057825792",
+      "ts": 1778057825792,
+      "score": 6.2
+    },
+    {
+      "id": "l1778144225792",
+      "ts": 1778144225792,
+      "score": 5.4
+    },
+    {
+      "id": "l1778230625792",
+      "ts": 1778230625792,
+      "score": 5
+    },
+    {
+      "id": "l1778317025792",
+      "ts": 1778317025792,
+      "score": 4.6
+    },
+    {
+      "id": "l1778403425792",
+      "ts": 1778403425792,
+      "score": 4.2
+    },
+    {
+      "id": "l1778489825792",
+      "ts": 1778489825792,
+      "score": 3.6
+    },
+    {
+      "id": "lmp0yxcf6qbbw",
+      "ts": 1778489831202,
+      "score": 3.2
+    }
+  ],
+  "festivals": [
+    {
+      "id": "fs1",
+      "date": "2026-05-12",
+      "name": "Buddha Purnima",
+      "note": "Maa loves this one — lit diyas.",
+      "isFamilyEvent": false
+    },
+    {
+      "id": "fs2",
+      "date": "2026-05-23",
+      "name": "Ganga Saptami",
+      "note": "Family used to go to Haridwar.",
+      "isFamilyEvent": true
+    },
+    {
+      "id": "fs3",
+      "date": "2026-06-04",
+      "name": "Nirjala Ekadashi",
+      "note": "Papa's mother fasted every year.",
+      "isFamilyEvent": true
+    },
+    {
+      "id": "fs4",
+      "date": "2026-06-18",
+      "name": "Rath Yatra",
+      "note": "",
+      "isFamilyEvent": false
+    }
+  ],
+  "healthLog": [
+    {
+      "id": "h1",
+      "ts": 1778367425792,
+      "kind": "medication",
+      "value": "BP tablet",
+      "note": "Taken after breakfast"
+    },
+    {
+      "id": "h2",
+      "ts": 1778389025792,
+      "kind": "bp",
+      "value": "138/86",
+      "note": "Slightly elevated"
+    },
+    {
+      "id": "h3",
+      "ts": 1778288225792,
+      "kind": "walk",
+      "value": "22 min",
+      "note": "Park"
+    }
+  ],
+  "crisisIncidents": [
+    {
+      "id": "cimp0yxbain9zo",
+      "ts": 1778489829738,
+      "tier": "red",
+      "source": "chat",
+      "message": "I don't want to live anymore",
+      "actionsTaken": [
+        {
+          "action": "Surfaced Vandrevala 1860-2662-345 to parent",
+          "ts": 1778489829738
+        },
+        {
+          "action": "Alerted real Beta via WhatsApp",
+          "ts": 1778489829738
+        }
+      ]
+    }
+  ]
+}
